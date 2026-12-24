@@ -9,7 +9,7 @@ The front end is written in vanilla Javascript 8 (ES8 - ECMAScript 2017) and the
 
 ## How to use
 1. Unpack the archive in the designated directory (i.e /home/\<user\>/projects/MatrixCalc).
-2. In the console, run:  bin/server_matrixAlgebra .
+2. In the console, run:  bin/Linux64/server_matrixAlgebra -v2 . (Windows64 for Windows 7/10/11 platforms)
    <img width="785" height="155" alt="image" src="./pictures/StartingServerDefaultParams.png" />
 
 4. Open the browser and go to the site 127.0.0.1:8080 .
